@@ -8,3 +8,8 @@ Thanh Hung, Do:
 2. From the assignment, I get some new idea how to work efficiently with group mates.
 3. I think it would be great if we can have some tips or pictures demonstrating how to do issues and Kanban board.
 
+Habib Javed: 
+1. The hardest part was setting up and getting the project part on github done.
+2. learning how to set up and new project. 
+3. Some more details on how to set up Kanban board. 
+
